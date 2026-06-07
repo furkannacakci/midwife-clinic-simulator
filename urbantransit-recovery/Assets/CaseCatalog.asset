@@ -1,0 +1,111 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 827dedabdf7be4f2d998637c297cc987, type: 3}
+  m_Name: CaseCatalog
+  m_EditorClassIdentifier: 
+  cases:
+  - caseId: birth-001
+    patientName: Zeynep
+    gender: 0
+    complaint: Sancilarim siklasti ve dogum baslamis olabilir. Bebegin durumunu kontrol
+      ettirmek istiyorum.
+    targetRoom: 6
+    requiredProcedure: 5
+    procedureDuration: 4
+    payment: 120
+    successMessage: Dogum destegi basarili. Anne ve bebek stabil.
+    resultMessage: 
+    needsTreatmentAfterResult: 0
+    treatmentDuration: 5
+    treatmentPayment: 180
+    treatmentResultMessage: 
+    wrongChoiceHints: []
+  - caseId: ultra-001
+    patientName: Elif
+    gender: 0
+    complaint: Gebeligimin 22. haftasindayim. Bebegin kalp atisini ve gelisimini
+      gormek icin ultrason kontrolune geldim.
+    targetRoom: 2
+    requiredProcedure: 1
+    procedureDuration: 4
+    payment: 120
+    successMessage: Ultrason tamamlandi. Bebegin kalp atimi ve gelisimi normal gorunuyor.
+    resultMessage: 
+    needsTreatmentAfterResult: 0
+    treatmentDuration: 5
+    treatmentPayment: 180
+    treatmentResultMessage: 
+    wrongChoiceHints: []
+  - caseId: exam-001
+    patientName: Aylin
+    gender: 0
+    complaint: Kasik agrim var ve hafif kanama fark ettim. Once muayene edilmem gerektigini
+      dusunuyorum.
+    targetRoom: 1
+    requiredProcedure: 0
+    procedureDuration: 4
+    payment: 120
+    successMessage: Muayene tamamlandi. Bulgular kaydedildi ve takip onerildi.
+    resultMessage: 
+    needsTreatmentAfterResult: 0
+    treatmentDuration: 5
+    treatmentPayment: 180
+    treatmentResultMessage: 
+    wrongChoiceHints: []
+  - caseId: xray-001
+    patientName: Merve
+    gender: 0
+    complaint: Dustum, bilegim cok agriyor. Gebe degilim ama klinige yakin oldugum
+      icin yardim istiyorum.
+    targetRoom: 3
+    requiredProcedure: 2
+    procedureDuration: 4
+    payment: 120
+    successMessage: Rontgen tamamlandi. Sonuc doktora yonlendirilmeye hazir.
+    resultMessage: 
+    needsTreatmentAfterResult: 0
+    treatmentDuration: 5
+    treatmentPayment: 180
+    treatmentResultMessage: 
+    wrongChoiceHints: []
+  - caseId: vaccine-001
+    patientName: Derya
+    gender: 0
+    complaint: Gebelik takibimde tetanoz asimi olmam gerektigi soylendi.
+    targetRoom: 4
+    requiredProcedure: 3
+    procedureDuration: 4
+    payment: 120
+    successMessage: Asi uygulandi ve hasta bilgilendirildi.
+    resultMessage: 
+    needsTreatmentAfterResult: 0
+    treatmentDuration: 5
+    treatmentPayment: 180
+    treatmentResultMessage: 
+    wrongChoiceHints: []
+  - caseId: med-001
+    patientName: Seda
+    gender: 0
+    complaint: Bulantim cok artti. Daha once verilen ilacimi yeniletmek ve dozunu
+      sormak istiyorum.
+    targetRoom: 5
+    requiredProcedure: 4
+    procedureDuration: 4
+    payment: 120
+    successMessage: Ilac danismanligi tamamlandi. Hasta guvenli kullanim konusunda
+      bilgilendirildi.
+    resultMessage: 
+    needsTreatmentAfterResult: 0
+    treatmentDuration: 5
+    treatmentPayment: 180
+    treatmentResultMessage: 
+    wrongChoiceHints: []
